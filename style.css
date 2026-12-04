@@ -212,35 +212,8 @@ section + section {
 
 /* About */
 .about {
-  display: grid;
-  grid-template-columns: 200px minmax(0, 640px);
-  gap: 48px;
-  align-items: start;
+  max-width: 680px;
   padding-top: 30px;
-}
-
-.about-photo {
-  width: 200px;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  border: 3px solid var(--slate);
-  overflow: hidden;
-  background: var(--card);
-  display: grid;
-  place-items: center;
-}
-
-.about-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.photo-placeholder {
-  font-weight: 900;
-  font-size: 3.4rem;
-  color: var(--muted);
 }
 
 .about-text h1 {
@@ -364,22 +337,6 @@ section + section {
 
 .project-card:hover .project-media img {
   transform: scale(1.03);
-}
-
-/* Placeholder panel until real work goes in: a faint drafting grid */
-.media-placeholder {
-  display: grid;
-  place-items: center;
-  height: 100%;
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #5b5559;
-  background-image:
-    linear-gradient(rgba(91, 112, 135, 0.18) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(91, 112, 135, 0.18) 1px, transparent 1px);
-  background-size: 20px 20px;
 }
 
 .project-body {
@@ -516,13 +473,7 @@ section + section {
   }
 
   .about {
-    grid-template-columns: 1fr;
-    gap: 24px;
     padding-top: 10px;
-  }
-
-  .about-photo {
-    width: 150px;
   }
 
   .projects-grid {
